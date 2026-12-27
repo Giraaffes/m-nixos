@@ -24,7 +24,7 @@
   imports = [
     ./services/watchtower.nix
     ./services/m-notifications.nix
-    ./services/m-app.nix
+    #./services/m-app.nix
   ];
 
   system.stateVersion = "26.05";

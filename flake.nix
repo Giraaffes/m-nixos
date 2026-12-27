@@ -62,6 +62,7 @@
     } // {
       installer = pkgs.lib.nixosSystem {
         system = "x86_64-linux";
+        specialArgs = { inherit resolve; };
         modules = [
           "${pkgs}/nixos/modules/installer/cd-dvd/installation-cd-minimal.nix"
           ./installer/configuration.nix
@@ -69,6 +70,7 @@
       };
       server = pkgs.lib.nixosSystem {
         system = "x86_64-linux";
+        specialArgs = { inherit resolve; };
         modules = [
           "${pkgs}/nixos/modules/virtualisation/digital-ocean-image.nix"
           ./server/configuration.nix
