@@ -12,6 +12,7 @@ in
     prismlauncher
     pkgsUnstable.rclone
     keepassxc
+    pkgsUnstable.spotify
   ];
 
   programs.gpg.enable = true;
